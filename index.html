@@ -220,6 +220,14 @@ section.block:nth-of-type(even){background:var(--card)}
 .tab-btn.active{background:var(--gold);color:#fff;border-color:var(--gold)}
 .tab-pane{display:none}
 .tab-pane.active{display:block}
+.pub-group{
+  display:flex;align-items:center;gap:10px;margin:26px 0 12px;
+  font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--gold);
+}
+.pub-group:first-child{margin-top:0}
+.pub-group .count{font-size:.72rem;letter-spacing:0;color:var(--muted);font-weight:600}
+.pub-group::after{content:"";flex:1;height:1px;background:var(--line)}
 .pub{
   background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
   padding:18px 22px;margin-bottom:12px;box-shadow:var(--shadow);
@@ -528,7 +536,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 
     <!-- INTERNATIONAL JOURNALS -->
     <div class="tab-pane" id="journals-intl">
-      <div class="pub"><div><span class="tag tag-q2">CAS Q2</span><span class="title"><a href="https://doi.org/10.1145/3871063" target="_blank" rel="noopener">I Believe in You: Robot Identity Design and Service Initiative</a></span></div><div class="meta">Qiao, B., Luo, Y., Wu, D., Song, S., Wang, H., &amp; <strong>Pan, Y.<span class="star">*</span></strong> (2027). <span class="venue">ACM Transactions on Human-Robot Interaction</span> · IF 7.0 · <a href="https://doi.org/10.1145/3871063" target="_blank" rel="noopener">Online First ↗</a></div></div>
+      <div class="pub-group">Multimodal Sentiment Analysis &amp; Affective Computing<span class="count">8</span></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-a">CCF A</span><span class="title">QEGF: A Quantum-Inspired Geometric and Energy-Based Fusion Framework for Multimodal Sentiment Analysis</span></div><div class="meta">Hu, Y., <strong>Pan, Y.<span class="star">*</span></strong>, et al. (2027). <span class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence</span> · IF 20.4</div></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">CAMC: A Conflict-Aware Multimodal Clue Model for Sarcasm Recognition</span></div><div class="meta">Li, Q., <strong>Pan, Y.<span class="star">*</span></strong>, Luo, Y., et al. (2027). <span class="venue">IEEE Transactions on Affective Computing</span> · IF 11.3</div></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">TCaN: Temporal Calibration Network for Dynamic MSA with Adaptive Modality Fusion</span></div><div class="meta">Hu, Y., <strong>Pan, Y.<span class="star">*</span></strong>, He, X., et al. (2027). <span class="venue">IEEE Transactions on Affective Computing</span> · IF 11.3</div></div>
@@ -536,20 +544,33 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">Target-specific Attention and Sentiment-guided GNN for Target-oriented MSA</span></div><div class="meta">Liu, S., Lu, T., Zhu, C., &amp; <strong>Pan, Y.<span class="star">*</span></strong> (2026). <span class="venue">IEEE Transactions on Affective Computing</span> · IF 9.8</div></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="title">QDRF: Quantized and Distilled Robust Fusion for Incomplete Data in MSA</span></div><div class="meta">Hou, J., Cheng, Z., Xing, C., et al., &amp; <strong>Pan, Y.<span class="star">*</span></strong> (2026). <span class="venue">Information Sciences</span> · IF 6</div></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="title">A Text-guided Cross-hierarchical Fusion and Multi-task Learning Framework for MSA</span></div><div class="meta">Zhu, M., <strong>Pan, Y.<span class="star">*</span></strong>, Xiang, N., et al. (2026). <span class="venue">Neural Networks</span> 202, 108995 · IF 6.3</div></div>
+      <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="title">A Multi-view and Multi-granularity Emotional Semantic Interaction Framework for MSA</span></div><div class="meta">Li, Z., Guo, X., Wu, H., et al., &amp; <strong>Pan, Y.<span class="star">*</span></strong> (2025). <span class="venue">Neurocomputing</span> 654, 131380 · IF 6.5</div></div>
+
+      <div class="pub-group">Label-Efficient &amp; Self-Supervised Multimodal Learning<span class="count">3</span></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">AL-HCL: Active Learning and Hierarchical Contrastive Learning for MSA with Fusion Guidance</span></div><div class="meta">He, X., <strong>Pan, Y.<span class="star">*</span></strong>, Xu, Z., Li, Z., Guo, X., &amp; Yang, C. (2025). <span class="venue">IEEE Transactions on Affective Computing</span> · IF 9.8</div></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">An Active Learning-based Reinforcement Contextual Information Fusion Model for MSA</span></div><div class="meta">He, X., <strong>Pan, Y.<span class="star">*</span></strong>, Chen, Y., et al. (2025). <span class="venue">IEEE/ACM Transactions on Audio, Speech and Language Processing</span> · IF 6.1</div></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">Multi-level Correlation Mining Framework with Self-supervised Label Generation for MSA</span></div><div class="meta">Li, Z., Guo, Q., <strong>Pan, Y.<span class="star">*</span></strong>, Ding, W.<span class="star">*</span>, et al. (2023). <span class="venue">Information Fusion</span> 99 · IF 18.4</div></div>
+
+      <div class="pub-group">3D Vision &amp; Point Cloud Learning<span class="count">1</span></div>
       <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="tag tag-caai">CAAI A</span><span class="title">DSANet: Dynamic and Structure-aware GCN for Sparse and Incomplete Point Cloud Learning</span></div><div class="meta">Li, Y., Baciu, G., Chen, R., Ding, W., Wang, H., <strong>Pan, Y.</strong>, &amp; Li, C. (2024). <span class="venue">IEEE Transactions on Neural Networks and Learning Systems</span> · IF 14.3</div></div>
-      <div class="pub"><div><span class="tag tag-q1">CAS Q1</span><span class="title">A Multi-view and Multi-granularity Emotional Semantic Interaction Framework for MSA</span></div><div class="meta">Li, Z., Guo, X., Wu, H., et al., &amp; <strong>Pan, Y.<span class="star">*</span></strong> (2025). <span class="venue">Neurocomputing</span> 654, 131380 · IF 6.5</div></div>
+
+      <div class="pub-group">Human–Robot Interaction<span class="count">1</span></div>
+      <div class="pub"><div><span class="tag tag-q2">CAS Q2</span><span class="title"><a href="https://doi.org/10.1145/3871063" target="_blank" rel="noopener">I Believe in You: Robot Identity Design and Service Initiative</a></span></div><div class="meta">Qiao, B., Luo, Y., Wu, D., Song, S., Wang, H., &amp; <strong>Pan, Y.<span class="star">*</span></strong> (2027). <span class="venue">ACM Transactions on Human-Robot Interaction</span> · IF 7.0 · <a href="https://doi.org/10.1145/3871063" target="_blank" rel="noopener">Online First ↗</a></div></div>
+
       <p class="pub-note"><span class="star">*</span> Corresponding author. A full list of 190+ peer-reviewed papers is available on my <a href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener">XJTLU scholar profile ↗</a> and <a href="https://scholar.google.com/citations?user=X_OGCucAAAAJ&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar ↗</a>.</p>
     </div>
 
     <!-- CHINESE JOURNALS -->
     <div class="tab-pane" id="journals-cn">
-      <div class="pub"><div><span class="tag tag-core">中文核心</span><span class="title">基于可形变规范化点云的三维人脸重建</span></div><div class="meta">刘姝, 张宇峰, 王科选, <strong>潘昱杉<span class="star">*</span></strong>, 王皓 (2025). <span class="venue">小型微型计算机系统</span>, 46(12), 2927–2933. <a href="https://doi.org/10.20009/j.cnki.21-1106/TP.2024-0506" target="_blank" rel="noopener">DOI ↗</a></div></div>
-      <div class="pub"><div><span class="tag tag-core">中文核心</span><span class="title">融合多头注意力TCN网络与触地预分类模块的六足机器人步态识别模型</span></div><div class="meta">陈逸阳, 费世杰, 毕晓宇, 吴狄, <strong>潘昱杉<span class="star">*</span></strong> (2025). <span class="venue">小型微型计算机系统</span>, 46(10), 2345–2350. <a href="https://doi.org/10.20009/j.cnki.21-1106/TP.2024-0389" target="_blank" rel="noopener">DOI ↗</a></div></div>
+      <div class="pub-group">生成式人工智能与大模型应用<span class="count">2</span></div>
       <div class="pub"><div><span class="tag tag-core">中文核心</span><span class="title">生成式人工智能大模型赋能的元宇宙生命体：前瞻和挑战</span></div><div class="meta">王皓, <strong>潘昱杉</strong>, 潘毅 (2023). <span class="venue">Big Data Research (大数据)</span>, 9(3), 85–96. <a href="https://doi.org/10.11959/j.issn.2096-0271.2023033" target="_blank" rel="noopener">DOI ↗</a></div></div>
       <div class="pub"><div><span class="tag tag-ccf">CCF 通讯</span><span class="title">提示工程在医疗信息产业中的应用：前瞻与挑战</span></div><div class="meta">王皓, 许东, <strong>潘昱杉</strong>, 潘毅 (2024). <span class="venue">CCF Communications (中国计算机学会通讯)</span>, 20(2), 50–58.</div></div>
+
+      <div class="pub-group">三维视觉与点云重建<span class="count">1</span></div>
+      <div class="pub"><div><span class="tag tag-core">中文核心</span><span class="title">基于可形变规范化点云的三维人脸重建</span></div><div class="meta">刘姝, 张宇峰, 王科选, <strong>潘昱杉<span class="star">*</span></strong>, 王皓 (2025). <span class="venue">小型微型计算机系统</span>, 46(12), 2927–2933. <a href="https://doi.org/10.20009/j.cnki.21-1106/TP.2024-0506" target="_blank" rel="noopener">DOI ↗</a></div></div>
+
+      <div class="pub-group">机器人与具身智能<span class="count">1</span></div>
+      <div class="pub"><div><span class="tag tag-core">中文核心</span><span class="title">融合多头注意力TCN网络与触地预分类模块的六足机器人步态识别模型</span></div><div class="meta">陈逸阳, 费世杰, 毕晓宇, 吴狄, <strong>潘昱杉<span class="star">*</span></strong> (2025). <span class="venue">小型微型计算机系统</span>, 46(10), 2345–2350. <a href="https://doi.org/10.20009/j.cnki.21-1106/TP.2024-0389" target="_blank" rel="noopener">DOI ↗</a></div></div>
     </div>
 
     <!-- CONFERENCES -->
