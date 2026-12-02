@@ -293,7 +293,7 @@ ul.awards li .y{font-weight:700;color:var(--heading);margin-right:6px}
 
 /* Teaching / students */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.stu-grid2{grid-template-columns:repeat(3,1fr)}
+.stu-grid2{grid-template-columns:repeat(4,1fr)}
 .stu-span2{grid-column:1 / -1}
 .stu{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
 .stu h4{color:var(--heading);font-size:.96rem;margin-bottom:8px}
@@ -351,6 +351,9 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
   nav ul{display:none;position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 16px;gap:2px;border-bottom:3px solid var(--gold);box-shadow:0 6px 14px rgba(20,40,50,.08)}
   nav ul.open{display:flex}
   .menu-btn{display:block}
+}
+@media (max-width:1100px){
+  .stu-grid2{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:860px){
   .hero h1{font-size:2rem}
@@ -812,6 +815,14 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
           <li>Zheyan Cheng</li>
           <li>Zixuan Wang</li>
           <li>Yanle Chen</li>
+        </ul>
+      </div>
+      <div class="stu">
+        <h4>Alumni in My Group</h4>
+        <ul>
+          <li>Hongfei Shen</li>
+          <li>Xinrui Li</li>
+          <li>Zhaoyi Huang</li>
         </ul>
       </div>
       <div class="stu stu-span2">
