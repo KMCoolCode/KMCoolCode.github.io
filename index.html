@@ -293,7 +293,7 @@ ul.awards li .y{font-weight:700;color:var(--heading);margin-right:6px}
 
 /* Teaching / students */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.stu-grid2{grid-template-columns:repeat(4,1fr)}
+.stu-grid2{grid-template-columns:repeat(3,1fr)}
 .stu-span2{grid-column:1 / -1}
 .stu{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
 .stu h4{color:var(--heading);font-size:.96rem;margin-bottom:8px}
@@ -305,6 +305,8 @@ ul.awards li .y{font-weight:700;color:var(--heading);margin-right:6px}
   background:rgba(179,79,46,.09);border-left:3px solid var(--gold);
   border-radius:6px;padding:10px 12px;
 }
+.stu-alumni ul{columns:4;column-gap:28px}
+.stu-alumni li{break-inside:avoid}
 .talks li{font-size:.92rem;padding:6px 0 6px 22px;position:relative;list-style:none;border-bottom:1px dashed var(--line)}
 .talks li::before{content:"🎤";position:absolute;left:0;top:6px;font-size:.8rem}
 
@@ -354,6 +356,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 }
 @media (max-width:1100px){
   .stu-grid2{grid-template-columns:repeat(2,1fr)}
+  .stu-alumni ul{columns:2}
 }
 @media (max-width:860px){
   .hero h1{font-size:2rem}
@@ -365,6 +368,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
   .logo-row-secondary img{height:26px}
   .logo-chip{padding:5px 9px}
   .about-grid,.cards2,.stu-grid2{grid-template-columns:1fr}
+  .stu-alumni ul{columns:1}
   .role-cards{grid-template-columns:1fr}
   .stats-grid{grid-template-columns:repeat(2,1fr)}
   .stat:nth-child(2),.stat:nth-child(4){border-right:none}
@@ -817,7 +821,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
           <li>Yanle Chen</li>
         </ul>
       </div>
-      <div class="stu">
+      <div class="stu stu-span2 stu-alumni">
         <h4>Alumni in My Group</h4>
         <ul>
           <li>Hongfei Shen (MSc, 2027)</li>
