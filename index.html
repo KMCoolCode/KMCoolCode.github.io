@@ -89,6 +89,12 @@ nav a:hover{background:rgba(194,90,60,.1);color:var(--gold)}
   content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;
   border:26px solid rgba(194,90,60,.16);border-radius:50%;
 }
+.hero::before{
+  content:"";position:absolute;left:0;right:0;bottom:0;
+  height:clamp(150px,24vw,300px);
+  background:url('bg-landmarks.svg') no-repeat center bottom/contain;
+  opacity:.45;pointer-events:none;
+}
 .hero-grid{display:flex;gap:40px;align-items:center;position:relative;z-index:1}
 .monogram{
   flex:0 0 132px;width:132px;height:132px;border-radius:50%;
