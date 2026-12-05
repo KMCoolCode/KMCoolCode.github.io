@@ -82,7 +82,9 @@ nav a:hover{background:rgba(194,90,60,.1);color:var(--gold)}
 
 /* ---------- Hero ---------- */
 .hero{
-  background:linear-gradient(160deg,#fbfdfd 0%,#fdf7f2 65%,#f8e5d8 100%);
+  background:
+    url('cloud-pattern.svg') center top/auto 220px repeat-x,
+    linear-gradient(160deg,#fbfdfd 0%,#fdf7f2 65%,#f8e5d8 100%);
   color:var(--ink);padding:72px 0 64px;position:relative;overflow:hidden;
 }
 .hero::after{
@@ -164,7 +166,7 @@ section.block:nth-of-type(even)>.wrap{position:relative;z-index:1}
   text-transform:uppercase;color:var(--gold);margin-bottom:6px;
 }
 .sec-head h2{font-size:1.9rem;color:var(--heading);font-weight:700;letter-spacing:.01em}
-.sec-head .rule{width:56px;height:3px;background:var(--gold);margin-top:10px;border-radius:2px}
+.sec-head .rule{width:140px;height:12px;background:url('meander.svg') repeat-x;background-size:24px 12px;margin-top:10px}
 
 /* About */
 .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
@@ -175,7 +177,7 @@ section.block:nth-of-type(even)>.wrap{position:relative;z-index:1}
 .factcard{
   background:var(--card);color:var(--ink);border-radius:var(--radius);
   padding:26px 26px 20px;box-shadow:var(--shadow);
-  border:1px solid var(--line);border-top:3px solid var(--gold);
+  border:1px solid var(--line);
 }
 .factcard h3{color:var(--gold);font-size:1.05rem;margin-bottom:12px;letter-spacing:.03em}
 .factcard ul{list-style:none}
@@ -209,7 +211,7 @@ section.block:nth-of-type(even)>.wrap{position:relative;z-index:1}
 .role-cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
 .role-card{
   background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  padding:20px 24px;box-shadow:var(--shadow);border-top:3px solid var(--gold);
+  padding:20px 24px;box-shadow:var(--shadow);
 }
 .role-card h3{
   font-size:1.08rem;color:var(--gold);letter-spacing:.02em;
@@ -307,6 +309,14 @@ ul.awards li .y{font-weight:700;color:var(--heading);margin-right:6px}
 .stu ul{list-style:none;font-size:.88rem;color:var(--muted)}
 .stu li{padding:3px 0 3px 16px;position:relative}
 .stu li::before{content:"·";position:absolute;left:4px;color:var(--gold);font-weight:900}
+
+/* Qin-Han meander accent on cards */
+.factcard,.role-card,.chip,.minicard,.stu{position:relative;overflow:hidden}
+.factcard::before,.role-card::before,.chip::before,.minicard::before,.stu::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:8px;
+  background:url('meander.svg') repeat-x;background-size:24px 8px;
+  opacity:.85;pointer-events:none;
+}
 .stu-cta{
   font-size:.9rem;font-weight:700;line-height:1.55;color:#8f3620;
   background:rgba(179,79,46,.09);border-left:3px solid var(--gold);
