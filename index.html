@@ -149,8 +149,15 @@ nav a:hover{background:rgba(194,90,60,.1);color:var(--gold)}
 .stat .lab{font-size:.83rem;color:var(--muted);margin-top:4px}
 
 /* ---------- Sections ---------- */
-section.block{padding:64px 0}
+section.block{padding:64px 0;position:relative}
 section.block:nth-of-type(even){background:var(--card)}
+section.block:nth-of-type(even)::after{
+  content:"";position:absolute;right:28px;bottom:24px;
+  width:130px;height:130px;
+  background:url('emblem-binggong.svg') no-repeat center/contain;
+  opacity:.1;pointer-events:none;z-index:0;
+}
+section.block:nth-of-type(even)>.wrap{position:relative;z-index:1}
 .sec-head{margin-bottom:34px}
 .sec-head .kicker{
   display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;
