@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <!-- brush ring: thin at upper-left, thick round cap at upper-right -->
+  <path fill="#1a1714" d="M91.42,46.56 A70,70 0 1 0 150.58,46.56 A6.4,6.4 0 0 0 140.77,54.72 A61,61 0 1 1 89.23,54.72 Z"/>
+  <!-- vermilion dot -->
+  <circle cx="121" cy="106" r="9" fill="#b34f2e"/>
+  <!-- underline brushstroke -->
+  <path fill="#1a1714" d="M47,173 Q120,166 196,174 Q200,176 193,179 Q120,187 47,187 A7,7 0 0 1 47,173 Z"/>
+</svg>
