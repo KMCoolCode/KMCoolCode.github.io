@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1850 400" width="1850" height="400" fill="none" stroke="#b9a596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <g opacity=".9">
-    <!-- Xi'an bell tower -->
-    <g transform="translate(-262,0)">
+    <!-- Xi'an bell tower (center x≈130) -->
+    <g transform="translate(-207,0)">
       <path d="M282,380 V362 H392 V380"/>
       <path d="M300,362 V306 H374 V362"/>
       <path d="M290,306 H384 L364,288 H310 Z"/>
@@ -11,16 +11,19 @@
       <path d="M312,306 V362 M326,306 V362 M340,306 V362 M354,306 V362 M368,306 V362"/>
     </g>
 
-    <!-- Suzhou Center -->
-    <g transform="translate(-397,0)">
-      <path d="M792,380 V214 Q792,152 851,152 Q910,152 910,214 V380"/>
-      <path d="M816,380 V236 Q816,200 851,200 Q886,200 886,236 V380"/>
-      <path d="M794,250 H814 M794,272 H814 M794,294 H814 M794,316 H814 M794,338 H814 M794,360 H814"/>
-      <path d="M888,250 H908 M888,272 H908 M888,294 H908 M888,316 H908 M888,338 H908 M888,360 H908"/>
+    <!-- Airplane -->
+    <g transform="translate(345,380)">
+      <path d="M-34,-22 H26 L22,-30 L-30,-30 Z"/>
+      <path d="M26,-22 L40,-26 L26,-30"/>
+      <path d="M8,-30 L18,-38 L22,-30"/>
+      <path d="M-2,-30 L-28,-52 L-20,-30"/>
+      <path d="M-30,-30 L-44,-42 L-36,-30"/>
+      <path d="M-28,-30 L-38,-50 L-32,-30"/>
+      <circle cx="40" cy="-26" r="3"/>
     </g>
 
-    <!-- NTNU, Hovedbygningen (Trondheim) -->
-    <g transform="translate(-502,0)">
+    <!-- NTNU, Hovedbygningen (Trondheim) (center x≈560) -->
+    <g transform="translate(-800,0)">
       <path d="M1300,380 V300 H1420 V380"/>
       <path d="M1292,300 H1428 L1412,286 H1308 Z"/>
       <path d="M1330,300 V270 H1390 V300"/>
@@ -34,8 +37,20 @@
       <path d="M1312,320 V300 M1408,320 V300"/>
     </g>
 
-    <!-- University of Oslo, main building + seal -->
-    <g transform="translate(-247,0)">
+    <!-- Cannon -->
+    <g transform="translate(775,380)">
+      <circle cx="-20" cy="-20" r="16"/>
+      <circle cx="-20" cy="-20" r="3"/>
+      <circle cx="20" cy="-20" r="16"/>
+      <circle cx="20" cy="-20" r="3"/>
+      <path d="M-20,-20 H20"/>
+      <path d="M-22,-20 L-12,-36 L14,-36 L22,-20"/>
+      <path d="M-6,-36 L34,-66 L40,-60 L0,-30 Z"/>
+      <path d="M34,-66 L42,-70 L40,-60"/>
+    </g>
+
+    <!-- University of Oslo, main building + seal (center x≈990) -->
+    <g transform="translate(-530,0)">
       <path d="M1440,380 V312 H1600 V380"/>
       <path d="M1432,312 H1608"/>
       <path d="M1440,312 L1520,268 L1600,312 Z"/>
@@ -46,8 +61,22 @@
       <path d="M1446,342 H1468 M1572,342 H1594"/>
     </g>
 
-    <!-- University of Liverpool, Victoria Building -->
-    <g transform="translate(-60,0)">
+    <!-- Tank -->
+    <g transform="translate(1205,380)">
+      <path d="M-40,-34 H42"/>
+      <path d="M-42,-16 H44"/>
+      <path d="M-38,-34 H36 L32,-46 H-34 Z"/>
+      <path d="M-22,-46 H20 L16,-56 H-18 Z"/>
+      <path d="M20,-52 H52"/>
+      <path d="M48,-56 V-48"/>
+      <circle cx="-28" cy="-25" r="5"/>
+      <circle cx="-10" cy="-25" r="5"/>
+      <circle cx="8" cy="-25" r="5"/>
+      <circle cx="26" cy="-25" r="5"/>
+    </g>
+
+    <!-- University of Liverpool, Victoria Building (center x≈1420) -->
+    <g transform="translate(-290,0)">
       <path d="M1630,380 V306 H1752 V380"/>
       <path d="M1630,306 L1652,286 L1674,306 M1674,306 L1698,282 L1722,306 M1722,306 L1744,288 L1752,306"/>
       <path d="M1640,380 V338 Q1647,328 1654,338 V380"/>
@@ -62,45 +91,8 @@
       <path d="M1766,380 V350 Q1772,342 1778,350 V380"/>
     </g>
 
-    <!-- Airplane (gap: bell tower → Suzhou Center) -->
-    <g transform="translate(262,380)">
-      <path d="M-34,-22 H26 L22,-30 L-30,-30 Z"/>
-      <path d="M26,-22 L40,-26 L26,-30"/>
-      <path d="M8,-30 L18,-38 L22,-30"/>
-      <path d="M-2,-30 L-28,-52 L-20,-30"/>
-      <path d="M-30,-30 L-44,-42 L-36,-30"/>
-      <path d="M-28,-30 L-38,-50 L-32,-30"/>
-      <circle cx="40" cy="-26" r="3"/>
-    </g>
-
-    <!-- Cannon (gap: Suzhou Center → NTNU) -->
-    <g transform="translate(656,380)">
-      <circle cx="-20" cy="-20" r="16"/>
-      <circle cx="-20" cy="-20" r="3"/>
-      <circle cx="20" cy="-20" r="16"/>
-      <circle cx="20" cy="-20" r="3"/>
-      <path d="M-20,-20 H20"/>
-      <path d="M-22,-20 L-12,-36 L14,-36 L22,-20"/>
-      <path d="M-6,-36 L34,-66 L40,-60 L0,-30 Z"/>
-      <path d="M34,-66 L42,-70 L40,-60"/>
-    </g>
-
-    <!-- Tank (gap: NTNU → University of Oslo) -->
-    <g transform="translate(1055,380)">
-      <path d="M-40,-34 H42"/>
-      <path d="M-42,-16 H44"/>
-      <path d="M-38,-34 H36 L32,-46 H-34 Z"/>
-      <path d="M-22,-46 H20 L16,-56 H-18 Z"/>
-      <path d="M20,-52 H52"/>
-      <path d="M48,-56 V-48"/>
-      <circle cx="-28" cy="-25" r="5"/>
-      <circle cx="-10" cy="-25" r="5"/>
-      <circle cx="8" cy="-25" r="5"/>
-      <circle cx="26" cy="-25" r="5"/>
-    </g>
-
-    <!-- Aircraft carrier (gap: University of Oslo → Liverpool) -->
-    <g transform="translate(1466,380)">
+    <!-- Aircraft carrier -->
+    <g transform="translate(1640,380)">
       <path d="M-54,-16 H56 L50,-30 L-48,-30 Z"/>
       <path d="M-56,-30 H58 L52,-36 L-50,-36 Z"/>
       <path d="M12,-36 H28 V-50 H16 Z"/>
