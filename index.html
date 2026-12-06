@@ -79,6 +79,11 @@ nav a{
 }
 nav a:hover{background:rgba(194,90,60,.1);color:var(--gold)}
 .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 10px;border-radius:6px;font-size:.85rem;cursor:pointer}
+.lang-switch{display:inline-flex;gap:2px;margin-left:8px;flex-shrink:0;align-items:center}
+.lang-switch button{background:transparent;border:1px solid transparent;color:var(--muted);font-size:.72rem;padding:5px 7px;border-radius:6px;cursor:pointer;font-weight:700;letter-spacing:.02em}
+.lang-switch button:hover{color:var(--gold)}
+.lang-switch button.active{background:rgba(194,90,60,.12);border-color:rgba(194,90,60,.4);color:var(--gold)}
+@media (max-width:480px){.lang-switch button{padding:4px 5px;font-size:.68rem}}
 
 /* ---------- Hero ---------- */
 .hero{
@@ -420,22 +425,27 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <header class="nav">
   <div class="wrap nav-inner">
     <div class="brand">Yushan Pan <span>潘昱杉</span></div>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">Menu ☰</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" data-i18n="menu_btn">Menu ☰</button>
     <nav>
       <ul id="navLinks">
-        <li><a href="#news">News</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#grants">Grants</a></li>
-        <li><a href="#awards">Awards</a></li>
-        <li><a href="#standards">Standards &amp; Patents</a></li>
-        <li><a href="#teaching">Teaching</a></li>
-        <li><a href="#students">People</a></li>
-        <li><a href="#service">Service</a></li>
+        <li><a href="#news" data-i18n="nav_news">News</a></li>
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#research" data-i18n="nav_research">Research</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+        <li><a href="#publications" data-i18n="nav_publications">Publications</a></li>
+        <li><a href="#grants" data-i18n="nav_grants">Grants</a></li>
+        <li><a href="#awards" data-i18n="nav_awards">Awards</a></li>
+        <li><a href="#standards" data-i18n="nav_standards">Standards &amp; Patents</a></li>
+        <li><a href="#teaching" data-i18n="nav_teaching">Teaching</a></li>
+        <li><a href="#students" data-i18n="nav_people">People</a></li>
+        <li><a href="#service" data-i18n="nav_service">Service</a></li>
       </ul>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="zh">中文</button>
+      <button data-lang="no">Norsk</button>
+    </div>
   </div>
 </header>
 
@@ -454,8 +464,8 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         <span class="badge">Member, ACM · AAAC · CSIG</span>
       </div>
       <div class="cta">
-        <a class="btn btn-gold" href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener">XJTLU Profile ↗</a>
-        <a class="btn btn-ghost" href="#publications">Selected Publications</a>
+        <a class="btn btn-gold" href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener" data-i18n="cta_profile">XJTLU Profile ↗</a>
+        <a class="btn btn-ghost" href="#publications" data-i18n="cta_pubs">Selected Publications</a>
         <a class="cta-mail js-mail" href="#" data-u="yushan.pan" data-d="liverpool.ac.uk">yushan.pan [at] liverpool.ac.uk</a>
       </div>
     </div>
@@ -465,11 +475,11 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <!-- STATS -->
 <div class="stats">
   <div class="wrap stats-grid">
-    <div class="stat"><div class="num">190+</div><div class="lab">peer-reviewed papers</div></div>
-    <div class="stat"><div class="num">86</div><div class="lab">CAS Q1/Q2 (TOP) journal articles</div></div>
-    <div class="stat"><div class="num"><em>5</em></div><div class="lab">edited books &amp; 1 chapter</div></div>
-    <div class="stat"><div class="num">¥4.5M</div><div class="lab">running grants as PI</div></div>
-    <div class="stat"><div class="num">40+</div><div class="lab">BSc &amp; MSc graduates supervised</div></div>
+    <div class="stat"><div class="num">190+</div><div class="lab" data-i18n="stat_papers">peer-reviewed papers</div></div>
+    <div class="stat"><div class="num">86</div><div class="lab" data-i18n="stat_q1q2">CAS Q1/Q2 (TOP) journal articles</div></div>
+    <div class="stat"><div class="num"><em>5</em></div><div class="lab" data-i18n="stat_books">edited books &amp; 1 chapter</div></div>
+    <div class="stat"><div class="num">¥4.5M</div><div class="lab" data-i18n="stat_grants">running grants as PI</div></div>
+    <div class="stat"><div class="num">40+</div><div class="lab" data-i18n="stat_grads">BSc &amp; MSc graduates supervised</div></div>
   </div>
 </div>
 
@@ -477,8 +487,8 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="about">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">About</span>
-      <h2>Professional Highlights</h2>
+      <span class="kicker" data-i18n="about_kicker">About</span>
+      <h2 data-i18n="about_h2">Professional Highlights</h2>
       <div class="rule"></div>
     </div>
     <div class="about-grid">
@@ -488,7 +498,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         <p>Prior to XJTLU, I was a tenured Senior Researcher at the <strong>Norwegian University of Science and Technology (NTNU)</strong>, and an industry consultant with PTC Inc. in Greater China and the USA.</p>
       </div>
       <aside class="factcard">
-        <h3>At a Glance</h3>
+        <h3 data-i18n="glance">At a Glance</h3>
         <ul>
           <li>7 CN patents granted/filed since 2024</li>
           <li>2 Chinese national standards (co-author)</li>
@@ -506,17 +516,17 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="research">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Research</span>
-      <h2>Sensing &amp; Perception, Interacting with the World</h2>
+      <span class="kicker" data-i18n="research_kicker">Research</span>
+      <h2 data-i18n="research_h2">Sensing &amp; Perception, Interacting with the World</h2>
       <div class="rule"></div>
     </div>
     <div class="chips">
-      <div class="chip"><h4>Multimodal Sentiment Analysis</h4><p>Cross-modal interaction, dynamic routing, and fusion for language, audio, and visual evidence in English and Chinese benchmarks.</p></div>
-      <div class="chip"><h4>Machine Unlearning</h4><p>Unlearning in multimodal data fusion for embedded intelligence under data-governance requirements.</p></div>
-      <div class="chip"><h4>Affordance-driven Robotics</h4><p>Multimodal manipulator response and robotic grasping in complex industrial environments.</p></div>
-      <div class="chip"><h4>Engineering CHI &amp; CSCW</h4><p>Tangible interaction, multi-surface environments, and geospatial interaction for collaborative maritime and industrial operations.</p></div>
-      <div class="chip"><h4>Face Anti-Spoofing</h4><p>Ultra-lightweight architectures, anomaly metrics, and multi-semantic GAN models for secure recognition.</p></div>
-      <div class="chip"><h4>Embedded &amp; AIoT Systems</h4><p>Hardware–software co-design, FPGA acceleration, and edge intelligence for perception tasks.</p></div>
+      <div class="chip"><h4 data-i18n="chip1">Multimodal Sentiment Analysis</h4><p>Cross-modal interaction, dynamic routing, and fusion for language, audio, and visual evidence in English and Chinese benchmarks.</p></div>
+      <div class="chip"><h4 data-i18n="chip2">Machine Unlearning</h4><p>Unlearning in multimodal data fusion for embedded intelligence under data-governance requirements.</p></div>
+      <div class="chip"><h4 data-i18n="chip3">Affordance-driven Robotics</h4><p>Multimodal manipulator response and robotic grasping in complex industrial environments.</p></div>
+      <div class="chip"><h4 data-i18n="chip4">Engineering CHI &amp; CSCW</h4><p>Tangible interaction, multi-surface environments, and geospatial interaction for collaborative maritime and industrial operations.</p></div>
+      <div class="chip"><h4 data-i18n="chip5">Face Anti-Spoofing</h4><p>Ultra-lightweight architectures, anomaly metrics, and multi-semantic GAN models for secure recognition.</p></div>
+      <div class="chip"><h4 data-i18n="chip6">Embedded &amp; AIoT Systems</h4><p>Hardware–software co-design, FPGA acceleration, and edge intelligence for perception tasks.</p></div>
     </div>
   </div>
 </section>
@@ -525,8 +535,8 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="news">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Latest Updates</span>
-      <h2>News</h2>
+      <span class="kicker" data-i18n="news_kicker">Latest Updates</span>
+      <h2 data-i18n="news_h2">News</h2>
       <div class="rule"></div>
     </div>
     <ul class="news">
@@ -541,7 +551,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 
     </ul>
     <details class="news-more-wrap">
-      <summary><span class="s-off">Show all News &#9662;</span><span class="s-on">Show less &#9652;</span></summary>
+      <summary><span class="s-off" data-i18n="news_more">Show all News &#9662;</span><span class="s-on" data-i18n="news_less">Show less &#9652;</span></summary>
       <ul class="news news-more">
       <li><span class="ndate">2026</span>Congratulations to the team! Three papers accepted at <span class="hl">IEEE TAC</span> (CAS Q1, TOP, IF 11.3) <span class="plus">+3</span> — <span class="t">CAMC</span>, <span class="t">TCaN</span>, and <span class="t">Semantic Purification and Time-Causal Stabilization with Energy-Inspired Arbitration for MSA</span>.</li>
 
@@ -573,13 +583,13 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="experience">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Career</span>
-      <h2>Experience &amp; Education</h2>
+      <span class="kicker" data-i18n="exp_kicker">Career</span>
+      <h2 data-i18n="exp_h2">Experience &amp; Education</h2>
       <div class="rule"></div>
     </div>
     <div class="about-grid">
       <div>
-        <h3 style="color:var(--heading);margin-bottom:18px;font-size:1.05rem">Work Experience</h3>
+        <h3 style="color:var(--heading);margin-bottom:18px;font-size:1.05rem" data-i18n="work_exp">Work Experience</h3>
         <div class="timeline">
           <div class="tl-item"><div class="tl-date">2025 – Present</div><div class="tl-title">Associate Professor</div><div class="tl-sub"><span class="u-gold">Xi'an Jiaotong–Liverpool University</span>, Suzhou, China</div></div>
           <div class="tl-item"><div class="tl-date">2022 – 2025</div><div class="tl-title">Assistant Professor</div><div class="tl-sub"><span class="u-gold">Xi'an Jiaotong–Liverpool University</span>, Suzhou, China</div></div>
@@ -590,7 +600,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         </div>
       </div>
       <div>
-        <h3 style="color:var(--heading);margin-bottom:18px;font-size:1.05rem">Education</h3>
+        <h3 style="color:var(--heading);margin-bottom:18px;font-size:1.05rem" data-i18n="education">Education</h3>
         <div class="timeline">
           <div class="tl-item"><div class="tl-date">2021</div><div class="tl-title">Habilitation — Norwegian University Pedagogy</div><div class="tl-sub">Equivalent to FHEA, UK · <span class="u-gold">NTNU</span>, Trondheim</div></div>
           <div class="tl-item"><div class="tl-date">2018</div><div class="tl-title">Ph.D. in Informatics</div><div class="tl-sub">Department of Informatics, <span class="u-gold">University of Oslo</span>, Norway</div></div>
@@ -600,7 +610,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
     </div>
     <div class="role-cards">
       <div class="role-card">
-        <h3>Administration &amp; Expert Roles</h3>
+        <h3 data-i18n="admin_roles">Administration &amp; Expert Roles</h3>
         <ul>
           <li><span class="y">2022–</span>Nationwide Expert for Random Inspection &amp; Evaluation of Undergraduate &amp; Postgraduate Graduation Theses, CDGDC (Ministry of Education)</li>
           <li><span class="y">2025–</span>University Academic Board Member, XJTLU</li>
@@ -612,7 +622,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         </ul>
       </div>
       <div class="role-card">
-        <h3>Professional Committee Work</h3>
+        <h3 data-i18n="committee">Professional Committee Work</h3>
         <ul>
           <li><span class="y">2026–29</span>Associate Professor, Ruijin–XJTLU Intelligent Medicine Institute, Shanghai Jiao Tong University</li>
           <li><span class="y">2023–26</span>Adjunct Faculty &amp; External Censor, NTNU &amp; University of Oslo</li>
@@ -628,15 +638,15 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="publications">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Scholarship</span>
-      <h2>Selected Publications</h2>
+      <span class="kicker" data-i18n="pub_kicker">Scholarship</span>
+      <h2 data-i18n="pub_h2">Selected Publications</h2>
       <div class="rule"></div>
     </div>
     <div class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="books">Books</button>
-      <button class="tab-btn" data-tab="journals-intl">International Journals</button>
-      <button class="tab-btn" data-tab="journals-cn">Chinese Journals</button>
-      <button class="tab-btn" data-tab="conferences">Conference Papers</button>
+      <button class="tab-btn active" data-tab="books" data-i18n="tab_books">Books</button>
+      <button class="tab-btn" data-tab="journals-intl" data-i18n="tab_intl">International Journals</button>
+      <button class="tab-btn" data-tab="journals-cn" data-i18n="tab_cn">Chinese Journals</button>
+      <button class="tab-btn" data-tab="conferences" data-i18n="tab_conf">Conference Papers</button>
     </div>
 
     <!-- BOOKS -->
@@ -679,7 +689,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
       <div class="pub"><div><span class="tag tag-b">CCF B</span><span class="title"><a href="https://dl.acm.org/doi/10.1145/3863954" target="_blank" rel="noopener">RelFACT: Reliable and Fast Aging-Aware Cell-to-Path Timing Analysis with Fine-Grained Transistor Stress Modeling</a></span></div><div class="meta">Hu, F., Shaik, J. B., Shao, Y., Liu, J., <strong>Pan, Y.</strong>, Singhal, S., &amp; Guo, X. (2027). <span class="venue">ACM Transactions on Design Automation of Electronic Systems</span> · IF 2.8</div></div>
       <div class="pub"><div><span class="tag tag-b">CCF B</span><span class="title"><a href="https://dl.acm.org/doi/10.1145/3847669" target="_blank" rel="noopener">Stall-Free Software–Hardware Co-Design for Perception-Driven Contrast-Limited Adaptive Histogram Equalization</a></span></div><div class="meta">Yu, Z., Zhao, H., Li, Z., <strong>Pan, Y.<span class="star">*</span></strong>, &amp; Guo, X.<span class="star">*</span> (2027). <span class="venue">ACM Transactions on Embedded Computing Systems</span> · IF 2.6</div></div>
 
-      <p class="pub-note"><span class="star">*</span> Corresponding author. A full list of 190+ peer-reviewed papers is available on my <a href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener">XJTLU scholar profile ↗</a> and <a href="https://scholar.google.com/citations?user=X_OGCucAAAAJ&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar ↗</a>.</p>
+      <p class="pub-note"><span class="star">*</span> Corresponding author. A full list of 190+ peer-reviewed papers is available on my <a href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener">XJTLU scholar profile ↗</a> and <a href="https://scholar.google.com/citations?user=X_OGCucAAAAJ&amp;sortby=pubdate" target="_blank" rel="noopener" data-i18n="foot_scholar">Google Scholar ↗</a>.</p>
     </div>
 
     <!-- CHINESE JOURNALS -->
@@ -718,8 +728,8 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="grants">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Funding</span>
-      <h2>Research Projects</h2>
+      <span class="kicker" data-i18n="grants_kicker">Funding</span>
+      <h2 data-i18n="grants_h2">Research Projects</h2>
       <div class="rule"></div>
     </div>
     <div class="cards2">
@@ -740,8 +750,8 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="awards">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Recognition</span>
-      <h2>Selected Awards</h2>
+      <span class="kicker" data-i18n="awards_kicker">Recognition</span>
+      <h2 data-i18n="awards_h2">Selected Awards</h2>
       <div class="rule"></div>
     </div>
     <ul class="awards">
@@ -764,11 +774,11 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="standards">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Innovation</span>
-      <h2>National Standards &amp; Patents</h2>
+      <span class="kicker" data-i18n="std_kicker">Innovation</span>
+      <h2 data-i18n="std_h2">National Standards &amp; Patents</h2>
       <div class="rule"></div>
     </div>
-    <h3 style="color:var(--heading);margin-bottom:14px;font-size:1.05rem">Chinese National Standards (Co-author)</h3>
+    <h3 style="color:var(--heading);margin-bottom:14px;font-size:1.05rem" data-i18n="cn_standards">Chinese National Standards (Co-author)</h3>
     <div class="std">
       <h4><a href="https://www.ndls.org.cn/standard/detail/584e04e0e0b436c4b8c0814fc0c2c380" target="_blank" rel="noopener">Technical Requirements and Test Specifications for All-in-One Programming Assistants</a></h4>
       <div class="m">辅助编程一体机技术要求及测试规范 · 2025 · MIIT / National Library for Standards</div>
@@ -777,7 +787,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
       <h4><a href="https://ndls.org.cn/standard/detail/f9489ef201b63e0f973730415acd9e7b" target="_blank" rel="noopener">T/CIE 257-2024 Large Model System Quality Requirements — Part 1: Text Type</a></h4>
       <div class="m">大模型系统质量要求 第一部分 文本类型 · 2025 · MIIT / National Library for Standards</div>
     </div>
-    <h3 style="color:var(--heading);margin:30px 0 14px;font-size:1.05rem">Patents</h3>
+    <h3 style="color:var(--heading);margin:30px 0 14px;font-size:1.05rem" data-i18n="patents">Patents</h3>
     <ul class="patent-list">
       <li><span class="y">2026</span> Cross-modal Spatiotemporal Conflict-based Short-video Sarcasm Detection</li>
       <li><span class="y">2026</span> Text-anchored Heterogeneity-preserving Fusion for MSA</li>
@@ -796,13 +806,13 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="teaching">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Education</span>
-      <h2>Teaching &amp; Invited Talks</h2>
+      <span class="kicker" data-i18n="teach_kicker">Education</span>
+      <h2 data-i18n="teach_h2">Teaching &amp; Invited Talks</h2>
       <div class="rule"></div>
     </div>
     <div class="about-grid">
       <div>
-        <h3 style="color:var(--heading);margin-bottom:14px;font-size:1.05rem">Courses</h3>
+        <h3 style="color:var(--heading);margin-bottom:14px;font-size:1.05rem" data-i18n="courses">Courses</h3>
         <ul class="awards">
           <li><span class="y">2022–</span>Human–Robot Interaction · Master's · Module Leader, XJTLU</li>
           <li><span class="y">2022–</span>Introduction to Object-Oriented Programming in Java · Bachelor's · Module Leader</li>
@@ -813,7 +823,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         <p style="font-size:.88rem;color:var(--muted);margin-top:12px">Guest lectures at University of Oslo, Osaka University, Xidian University, Xi'an Jiaotong University, SJTU, Google Research, and China Mobile Research Institute, among others.</p>
       </div>
       <div>
-        <h3 style="color:var(--heading);margin-bottom:14px;font-size:1.05rem">Selected Talks &amp; Panels</h3>
+        <h3 style="color:var(--heading);margin-bottom:14px;font-size:1.05rem" data-i18n="talks">Selected Talks &amp; Panels</h3>
         <ul class="talks">
           <li>2026 · 中国情感智能大会：多模态情感分论坛 &amp; 具身情感智能分论坛 — 北京西郊宾馆</li>
           <li>2025 · Media interview: AI Development and the Indispensability of Critical Thinking — <a href="https://www.thepaper.cn/newsDetail_forward_30132253" target="_blank" rel="noopener">The Paper (澎湃新闻)</a></li>
@@ -834,13 +844,13 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="students">
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">Mentorship</span>
-      <h2>People</h2>
+      <span class="kicker" data-i18n="people_kicker">Mentorship</span>
+      <h2 data-i18n="people_h2">People</h2>
       <div class="rule"></div>
     </div>
     <div class="grid3 stu-grid2">
       <div class="stu">
-        <h4>Current Ph.D. Students</h4>
+        <h4 data-i18n="phd_cur">Current Ph.D. Students</h4>
         <ul>
           <li>Ziyue Zhang (primary, 2027)</li>
           <li>Yifan Gao (primary, 2028)</li>
@@ -853,31 +863,31 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         </ul>
       </div>
       <div class="stu">
-        <h4>Current MSc &amp; MRes Students</h4>
+        <h4 data-i18n="msc_cur">Current MSc &amp; MRes Students</h4>
         <ul>
           <li>Xinyi Wang (2028)</li>
         </ul>
         <p class="stu-cta">Looking for highly motivated MSc &amp; MRes students with interests in Affective Computing and Intelligent Interaction.</p>
       </div>
       <div class="stu">
-        <h4>Current BSc &amp; BEng Students</h4>
+        <h4 data-i18n="bsc_cur">Current BSc &amp; BEng Students</h4>
         <ul>
           <li>Yuxuan Hu</li>
           <li>Hongyi Wu</li>
         </ul>
       </div>
       <div class="stu stu-span2 stu-alumni">
-        <h4>Alumni</h4>
-        <p style="font-size:.82rem;color:var(--muted);margin:-4px 0 6px">Mainland China alumni only; listed for 2022 and later only.</p>
-        <h5 class="alumni-sub">Postdoc</h5>
+        <h4 data-i18n="alumni">Alumni</h4>
+        <p style="font-size:.82rem;color:var(--muted);margin:-4px 0 6px" data-i18n="alumni_note">Mainland China alumni only; listed for 2022 and later only.</p>
+        <h5 class="alumni-sub" data-i18n="alumni_postdoc">Postdoc</h5>
         <ul>
           <li>Yiming Luo (now Associate Researcher at Xidian, former postdoc in group, 2026)</li>
         </ul>
-        <h5 class="alumni-sub">PhD</h5>
+        <h5 class="alumni-sub" data-i18n="alumni_phd">PhD</h5>
         <ul>
           <li>Guoxia Xu (NTNU, 2023; now Lecturer at NJUPT)</li>
         </ul>
-        <h5 class="alumni-sub">MSc</h5>
+        <h5 class="alumni-sub" data-i18n="alumni_msc">MSc</h5>
         <ul>
           <li>Hongfei Shen (2027)</li>
           <li>Xinrui Li (2027)</li>
@@ -906,7 +916,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
           <li>Jiahui Yan (2023)</li>
           <li>Ziyue Zhang (2023)</li>
         </ul>
-        <h5 class="alumni-sub">BSc &amp; BEng</h5>
+        <h5 class="alumni-sub" data-i18n="alumni_bsc">BSc &amp; BEng</h5>
         <ul>
           <li>Yanle Chen (2027)</li>
           <li>Zhihao Jin (2027)</li>
@@ -931,7 +941,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         </ul>
       </div>
       <div class="stu stu-span2">
-        <h4>BSc / MSc / Ph.D. Placements</h4>
+        <h4 data-i18n="placements">BSc / MSc / Ph.D. Placements</h4>
         <ul>
           <li>30+ BSc/MSc graduates supervised</li>
           <li>Ph.D. graduates (incl. collaborated) now at Xidian University, DNV, Northwestern Polytechnical University (NPU), Nanjing University of Posts and Telecommunications (NJUPT), Osaka University, among others.</li>
@@ -947,14 +957,14 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 <section class="block" id="service">
   <div class="wrap svc">
     <div class="sec-head">
-      <span class="kicker">Community</span>
-      <h2>Academic Service</h2>
+      <span class="kicker" data-i18n="svc_kicker">Community</span>
+      <h2 data-i18n="svc_h2">Academic Service</h2>
       <div class="rule"></div>
     </div>
     <div class="chips">
-      <div class="chip"><h4>Conference Leadership</h4><p>Associate Chair for ACM CHI, CSCW, DIS, and ICMI; Vice Chair (2025–27) and Treasurer (2024–25) of the Xi'an ACM SIGCHI Chapter.</p></div>
-      <div class="chip"><h4>Committee Service</h4><p>Expert Evaluator, European Commission (Horizon Europe); Reviewer, Open Research Europe; ACM SIGCHI CARES Committee (2022–2026); CCF and CAA professional committee member.</p></div>
-      <div class="chip"><h4>National Innovation Expertise</h4><p>Specially-invited expert for major projects at the Yangtze River Delta National Center of Technology Innovation (NICE).</p></div>
+      <div class="chip"><h4 data-i18n="svc_chip1">Conference Leadership</h4><p>Associate Chair for ACM CHI, CSCW, DIS, and ICMI; Vice Chair (2025–27) and Treasurer (2024–25) of the Xi'an ACM SIGCHI Chapter.</p></div>
+      <div class="chip"><h4 data-i18n="svc_chip2">Committee Service</h4><p>Expert Evaluator, European Commission (Horizon Europe); Reviewer, Open Research Europe; ACM SIGCHI CARES Committee (2022–2026); CCF and CAA professional committee member.</p></div>
+      <div class="chip"><h4 data-i18n="svc_chip3">National Innovation Expertise</h4><p>Specially-invited expert for major projects at the Yangtze River Delta National Center of Technology Innovation (NICE).</p></div>
     </div>
     <p class="reviewers" style="margin-top:22px">Reviewer for <strong>Nature Communications</strong>, IEEE TPAMI, IEEE TNNLS, IEEE Transactions on Affective Computing, IEEE/ACM TASLP, IEEE Transactions on Image Processing, IEEE Transactions on Industrial Informatics, IEEE Transactions on Multimedia, and many other journals, plus ACM CHI, CSCW, DIS, ICMI, and HRI conferences. Book reviewer for Cambridge University Press, CRC Press, and Routledge.</p>
   </div>
@@ -967,14 +977,14 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
       <div class="small">Associate Professor · MSc HCI Programme Director<br>Xi'an Jiaotong–Liverpool University, Suzhou, China</div>
     </div>
     <div>
-      <div style="color:#fff;font-weight:700;font-size:.95rem;margin-bottom:4px">Contact</div>
+      <div style="color:#fff;font-weight:700;font-size:.95rem;margin-bottom:4px" data-i18n="foot_contact">Contact</div>
       <a id="contactMail" class="js-mail" href="#" data-u="yushan.pan" data-d="liverpool.ac.uk">yushan.pan [at] liverpool.ac.uk</a>
     </div>
     <div>
-      <a href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener">XJTLU Scholar Profile ↗</a><br>
-      <a href="https://scholar.google.com/citations?user=X_OGCucAAAAJ&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar ↗</a><br>
-      <a href="https://cicc-xjtlu.github.io/index.html" target="_blank" rel="noopener">SIP Affective Computing &amp; Interactive Health Platform ↗</a>
-      <div class="small">Last updated: October 2026</div>
+      <a href="https://scholar.xjtlu.edu.cn/en/persons/YushanPan" target="_blank" rel="noopener" data-i18n="foot_profile">XJTLU Scholar Profile ↗</a><br>
+      <a href="https://scholar.google.com/citations?user=X_OGCucAAAAJ&amp;sortby=pubdate" target="_blank" rel="noopener" data-i18n="foot_scholar">Google Scholar ↗</a><br>
+      <a href="https://cicc-xjtlu.github.io/index.html" target="_blank" rel="noopener" data-i18n="foot_platform">SIP Affective Computing &amp; Interactive Health Platform ↗</a>
+      <div class="small" data-i18n="foot_updated">Last updated: October 2026</div>
     </div>
   </div>
   <div class="affil-logos" style="max-width:1100px;margin:28px auto 0;border-top:1px solid rgba(255,255,255,.12);padding-top:24px">
@@ -1024,6 +1034,94 @@ document.querySelectorAll('.js-mail').forEach(function(m){
   m.href='mailto:'+addr;
   m.textContent=addr;
 });
+</script>
+
+<script>
+var I18N={
+  en:{
+    doc_title:"Yushan Pan — Associate Professor, XJTLU",
+    menu_aria:"Toggle menu",top_aria:"Back to top",
+    menu_btn:"Menu ☰",
+    nav_news:"News",nav_about:"About",nav_research:"Research",nav_experience:"Experience",nav_publications:"Publications",nav_grants:"Grants",nav_awards:"Awards",nav_standards:"Standards & Patents",nav_teaching:"Teaching",nav_people:"People",nav_service:"Service",
+    cta_profile:"XJTLU Profile ↗",cta_pubs:"Selected Publications",
+    stat_papers:"peer-reviewed papers",stat_q1q2:"CAS Q1/Q2 (TOP) journal articles",stat_books:"edited books & 1 chapter",stat_grants:"running grants as PI",stat_grads:"BSc & MSc graduates supervised",
+    about_kicker:"About",about_h2:"Professional Highlights",
+    research_kicker:"Research",research_h2:"Sensing & Perception, Interacting with the World",
+    news_kicker:"Latest Updates",news_h2:"News",news_more:"Show all News ▾",news_less:"Show less ▴",
+    exp_kicker:"Career",exp_h2:"Experience & Education",work_exp:"Work Experience",education:"Education",admin_roles:"Administration & Expert Roles",committee:"Professional Committee Work",
+    pub_kicker:"Scholarship",pub_h2:"Selected Publications",tab_books:"Books",tab_intl:"International Journals",tab_cn:"Chinese Journals",tab_conf:"Conference Papers",
+    grants_kicker:"Funding",grants_h2:"Research Projects",
+    awards_kicker:"Recognition",awards_h2:"Selected Awards",
+    std_kicker:"Innovation",std_h2:"National Standards & Patents",cn_standards:"Chinese National Standards (Co-author)",patents:"Patents",
+    teach_kicker:"Education",teach_h2:"Teaching & Invited Talks",courses:"Courses",talks:"Selected Talks & Panels",
+    people_kicker:"Mentorship",people_h2:"People",phd_cur:"Current Ph.D. Students",msc_cur:"Current MSc & MRes Students",bsc_cur:"Current BSc & BEng Students",alumni:"Alumni",placements:"BSc / MSc / Ph.D. Placements",alumni_note:"Mainland China alumni only; listed for 2022 and later only.",alumni_postdoc:"Postdoc",alumni_phd:"PhD",alumni_msc:"MSc",alumni_bsc:"BSc & BEng",
+    glance:"At a Glance",
+    chip1:"Multimodal Sentiment Analysis",chip2:"Machine Unlearning",chip3:"Affordance-driven Robotics",chip4:"Engineering CHI & CSCW",chip5:"Face Anti-Spoofing",chip6:"Embedded & AIoT Systems",
+    svc_kicker:"Community",svc_h2:"Academic Service",svc_chip1:"Conference Leadership",svc_chip2:"Committee Service",svc_chip3:"National Innovation Expertise",
+    foot_contact:"Contact",foot_profile:"XJTLU Scholar Profile ↗",foot_scholar:"Google Scholar ↗",foot_platform:"SIP Affective Computing & Interactive Health Platform ↗",foot_updated:"Last updated: October 2026"
+  },
+  zh:{
+    doc_title:"潘昱杉 — 西交利物浦大学 副教授",
+    menu_aria:"切换菜单",top_aria:"返回顶部",
+    menu_btn:"菜单 ☰",
+    nav_news:"新闻",nav_about:"关于",nav_research:"研究",nav_experience:"经历",nav_publications:"发表",nav_grants:"项目",nav_awards:"获奖",nav_standards:"标准与专利",nav_teaching:"教学",nav_people:"团队",nav_service:"服务",
+    cta_profile:"西交利物浦主页 ↗",cta_pubs:"精选论文",
+    stat_papers:"同行评审论文",stat_q1q2:"CAS 一区/二区（TOP）期刊论文",stat_books:"编著书籍及 1 个章节",stat_grants:"在研主持项目",stat_grads:"指导毕业的本科与硕士生",
+    about_kicker:"简介",about_h2:"职业亮点",
+    research_kicker:"研究",research_h2:"感知与世界交互",
+    news_kicker:"最新动态",news_h2:"新闻",news_more:"查看全部新闻 ▾",news_less:"收起 ▴",
+    exp_kicker:"职业经历",exp_h2:"工作与教育经历",work_exp:"工作经历",education:"教育经历",admin_roles:"行政与专家职务",committee:"专业委员会工作",
+    pub_kicker:"学术成果",pub_h2:"精选论文",tab_books:"著作",tab_intl:"国际期刊",tab_cn:"中文期刊",tab_conf:"会议论文",
+    grants_kicker:"经费",grants_h2:"研究项目",
+    awards_kicker:"荣誉",awards_h2:"主要获奖",
+    std_kicker:"创新",std_h2:"国家标准与专利",cn_standards:"中国国家标准（合著）",patents:"专利",
+    teach_kicker:"教育",teach_h2:"教学与特邀报告",courses:"课程",talks:"特邀报告与论坛",
+    people_kicker:"指导",people_h2:"团队",phd_cur:"在读博士生",msc_cur:"在读硕士与研究型硕士",bsc_cur:"在读本科与工程学士",alumni:"校友",placements:"本科/硕士/博士 去向",alumni_note:"仅含中国大陆校友，且仅列 2022 年及以后。",alumni_postdoc:"博士后",alumni_phd:"博士",alumni_msc:"硕士",alumni_bsc:"本科与工程学士",
+    glance:"概览",
+    chip1:"多模态情感分析",chip2:"机器遗忘",chip3:"可供性驱动机器人",chip4:"工程化 CHI 与 CSCW",chip5:"人脸反欺诈",chip6:"嵌入式与 AIoT 系统",
+    svc_kicker:"学术社区",svc_h2:"学术服务",svc_chip1:"会议组织",svc_chip2:"委员会服务",svc_chip3:"国家创新专家",
+    foot_contact:"联系方式",foot_profile:"西交利物浦学者主页 ↗",foot_scholar:"谷歌学术 ↗",foot_platform:"苏州工业园区情感计算与交互健康平台 ↗",foot_updated:"最后更新：2026 年 10 月"
+  },
+  no:{
+    doc_title:"Yushan Pan — Førsteamanuensis, XJTLU",
+    menu_aria:"Bytt meny",top_aria:"Til toppen",
+    menu_btn:"Meny ☰",
+    nav_news:"Nyheter",nav_about:"Om",nav_research:"Forskning",nav_experience:"Erfaring",nav_publications:"Publikasjoner",nav_grants:"Midler",nav_awards:"Priser",nav_standards:"Standarder & patent",nav_teaching:"Undervisning",nav_people:"Gruppe",nav_service:"Tjenester",
+    cta_profile:"XJTLU-profil ↗",cta_pubs:"Utvalgte publikasjoner",
+    stat_papers:"fagfellevurderte publikasjoner",stat_q1q2:"CAS Q1/Q2 (TOP) tidsskriftartikler",stat_books:"redigerte bøker & 1 kapittel",stat_grants:"pagaende prosjekter som PI",stat_grads:"veiledede BSc- og MSc-utdannede",
+    about_kicker:"Om",about_h2:"Karriere i korthet",
+    research_kicker:"Forskning",research_h2:"Sansing og persepsjon, i samhandling med verden",
+    news_kicker:"Siste oppdateringer",news_h2:"Nyheter",news_more:"Vis alle nyheter ▾",news_less:"Vis mindre ▴",
+    exp_kicker:"Karriere",exp_h2:"Erfaring og utdanning",work_exp:"Arbeidserfaring",education:"Utdanning",admin_roles:"Administrasjon og ekspertroller",committee:"Faglige utvalg",
+    pub_kicker:"Faglig innsats",pub_h2:"Utvalgte publikasjoner",tab_books:"Boker",tab_intl:"Internasjonale tidsskrifter",tab_cn:"Kinesiske tidsskrifter",tab_conf:"Konferanseartikler",
+    grants_kicker:"Midler",grants_h2:"Forskningsprosjekter",
+    awards_kicker:"Anerkjennelse",awards_h2:"Utvalgte priser",
+    std_kicker:"Innovasjon",std_h2:"Nasjonale standarder og patent",cn_standards:"Kinesiske nasjonale standarder (medforfatter)",patents:"Patent",
+    teach_kicker:"Utdanning",teach_h2:"Undervisning og inviterte foredrag",courses:"Emner",talks:"Utvalgte foredrag og paneler",
+    people_kicker:"Veiledning",people_h2:"Gruppe",phd_cur:"Navaerende ph.d.-studenter",msc_cur:"Navaerende MSc- og MRes-studenter",bsc_cur:"Navaerende BSc- og BEng-studenter",alumni:"Tidligere studenter",placements:"BSc / MSc / Ph.D.-plasseringer",alumni_note:"Bare tidligere studenter fra fastlands-Kina; oppfort for 2022 og senere.",alumni_postdoc:"Postdoc",alumni_phd:"Ph.d.",alumni_msc:"MSc",alumni_bsc:"BSc og BEng",
+    glance:"Oversikt",
+    chip1:"Multimodal sentimentanalyse",chip2:"Maskinavlaering",chip3:"Affordans-styrt robotikk",chip4:"Ingeniorfaglig CHI og CSCW",chip5:"Ansikts-antiforfalskning",chip6:"Innebygde og AIoT-systemer",
+    svc_kicker:"Felleskap",svc_h2:"Akademisk tjeneste",svc_chip1:"Konferanseledelse",svc_chip2:"Utvalgstjeneste",svc_chip3:"Nasjonal innovasjonsekspertise",
+    foot_contact:"Kontakt",foot_profile:"XJTLU forskerprofil ↗",foot_scholar:"Google Scholar ↗",foot_platform:"SIP-affektiv databehandling og interaktiv helseplattform ↗",foot_updated:"Sist oppdatert: oktober 2026"
+  }
+};
+function applyLang(lang){
+  if(!I18N[lang]) lang="en";
+  var d=I18N[lang], en=I18N.en;
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n");
+    if(d[k]!=null) el.textContent=d[k]; else if(en[k]!=null) el.textContent=en[k];
+  });
+  if(d.doc_title) document.title=d.doc_title;
+  var mb=document.getElementById("menuBtn"); if(mb){mb.setAttribute("aria-label",d.menu_aria||en.menu_aria);}
+  var tt=document.getElementById("toTop"); if(tt){tt.setAttribute("aria-label",d.top_aria||en.top_aria);tt.setAttribute("title",d.top_aria||en.top_aria);}
+  document.querySelectorAll(".lang-switch button").forEach(function(b){b.classList.toggle("active",b.dataset.lang===lang);});
+  try{localStorage.setItem("lang",lang);}catch(e){}
+}
+document.querySelectorAll(".lang-switch button").forEach(function(b){b.addEventListener("click",function(){applyLang(b.dataset.lang);});});
+var _saved="en"; try{_saved=localStorage.getItem("lang")||"en";}catch(e){}
+applyLang(_saved);
 </script>
 </body>
 </html>
