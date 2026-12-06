@@ -79,11 +79,14 @@ nav a{
 }
 nav a:hover{background:rgba(194,90,60,.1);color:var(--gold)}
 .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 10px;border-radius:6px;font-size:.85rem;cursor:pointer}
-.lang-switch{display:inline-flex;gap:2px;margin-left:8px;flex-shrink:0;align-items:center}
-.lang-switch button{background:transparent;border:1px solid transparent;color:var(--muted);font-size:.72rem;padding:5px 7px;border-radius:6px;cursor:pointer;font-weight:700;letter-spacing:.02em}
+.hero-lang{position:absolute;top:20px;left:0;right:0;display:flex;justify-content:flex-end;z-index:3;pointer-events:none}
+.lang-switch{display:inline-flex;gap:2px;align-items:center;pointer-events:auto;
+  background:rgba(255,255,255,.72);border:1px solid rgba(194,90,60,.22);border-radius:999px;padding:3px;
+  backdrop-filter:blur(4px);box-shadow:0 2px 10px rgba(20,40,50,.06)}
+.lang-switch button{background:transparent;border:1px solid transparent;color:var(--muted);font-size:.72rem;padding:4px 9px;border-radius:999px;cursor:pointer;font-weight:700;letter-spacing:.02em}
 .lang-switch button:hover{color:var(--gold)}
 .lang-switch button.active{background:rgba(194,90,60,.12);border-color:rgba(194,90,60,.4);color:var(--gold)}
-@media (max-width:480px){.lang-switch button{padding:4px 5px;font-size:.68rem}}
+@media (max-width:480px){.hero-lang{top:12px}.lang-switch button{padding:3px 6px;font-size:.68rem}}
 
 /* ---------- Hero ---------- */
 .hero{
@@ -441,16 +444,18 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
         <li><a href="#service" data-i18n="nav_service">Service</a></li>
       </ul>
     </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-lang">
     <div class="lang-switch" role="group" aria-label="Language">
       <button data-lang="en" class="active">EN</button>
       <button data-lang="zh">中文</button>
       <button data-lang="no">Norsk</button>
     </div>
   </div>
-</header>
-
-<!-- HERO -->
-<div class="hero">
   <div class="wrap hero-grid">
     <img class="monogram" src="Yushan.jpg" alt="Portrait of Yushan Pan">
     <div>
