@@ -341,6 +341,20 @@ ul.awards li .y{font-weight:700;color:var(--heading);margin-right:6px}
 .news .t{color:#2b333b;font-weight:600}
 .news .v{color:var(--muted);font-size:.85rem}
 .news .plus{display:inline-block;background:rgba(76,140,60,.13);color:#38661f;font-weight:700;font-size:.72rem;padding:1px 7px;border-radius:4px;margin:0 3px;vertical-align:middle}
+.news-more-wrap{margin-top:6px}
+.news-more-wrap>summary{list-style:none;cursor:pointer;display:inline-block;color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.04em;padding:8px 18px;border:1px solid var(--line);border-radius:999px;transition:background .2s,border-color .2s}
+.news-more-wrap>summary:hover{background:rgba(194,90,60,.08);border-color:var(--gold)}
+.news-more-wrap>summary::-webkit-details-marker{display:none}
+.news-more-wrap .s-on{display:none}
+.news-more-wrap[open] .s-on{display:inline}
+.news-more-wrap[open] .s-off{display:none}
+.news-more-wrap[open]>summary{margin-bottom:12px}
+.news-more{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.news-more-wrap[open] .news-more{max-height:860px;overflow-y:auto;padding-right:6px}
+.news-more::-webkit-scrollbar{width:8px}
+.news-more::-webkit-scrollbar-thumb{background:rgba(179,79,46,.35);border-radius:8px}
+.news-more::-webkit-scrollbar-thumb:hover{background:rgba(179,79,46,.55)}
+.news-more::-webkit-scrollbar-track{background:transparent}
 
 /* Service */
 .svc p+p{margin-top:12px}
@@ -521,7 +535,10 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
       <li><span class="ndate">2026.12</span>Congratulations to the team! Paper accepted at <span class="hl">AAAI 2027</span> (CCF A) <span class="plus">+1</span> — <span class="t">Beyond Plausible Responses: A Controlled 2 x 2 Benchmark for Relational Evaluation of Persona–State Decisions in LLMs</span>.</li>
 
       <li><span class="ndate">2026.12</span>Congratulations to the team! Paper accepted at <span class="hl">CAAI TRIT</span> (CAS Q1, TOP) <span class="plus">+1</span> — <span class="t">Quality-Preserving Acceleration of Video Diffusion Transformers via Spatio-Temporal Frequency-Aware Caching</span>.</li>
-
+    </ul>
+    <details class="news-more-wrap">
+      <summary><span class="s-off">Show all News &#9662;</span><span class="s-on">Show less &#9652;</span></summary>
+      <ul class="news news-more">
       <li><span class="ndate">2026.12</span>Congratulations to the team! Paper accepted at <span class="hl">IEEE TPAMI</span> (IF 20.4, CCF A, CAS Q1, TOP) <span class="plus">+1</span> — <span class="t">QEGF: A Quantum-Inspired Geometric and Energy-Based Fusion Framework for Multimodal Sentiment Analysis</span>.</li>
 
       <li><span class="ndate">2026.12</span>Congratulations to the team! Paper published online at <span class="hl">ACM THRI</span> — a leading journal in Human–Robot Interaction <span class="plus">+1</span> — <span class="t">I Believe in You: Robot Identity Design and Service Initiative</span> (Online First).</li>
@@ -548,6 +565,7 @@ footer .small{font-size:.83rem;margin-top:8px;color:#9fb3b3}
 
       <li><span class="ndate">2025</span>Congratulations to the team! Paper published at <span class="hl">Neurocomputing</span> (IF 6.5) <span class="plus">+1</span> — <span class="t">A Multi-view and Multi-granularity Emotional Semantic Interaction Framework for MSA</span>.</li>
     </ul>
+    </details>
   </div>
 </section>
 
